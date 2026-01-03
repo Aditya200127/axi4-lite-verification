@@ -1,0 +1,11 @@
+obj_dir/
+*.log
+*.vcd
+*.fst
+sim_*
+
+obj_dir/
+*.log
+*.vcd
+*.fst
+sim_*
